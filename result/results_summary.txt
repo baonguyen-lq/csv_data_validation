@@ -1,0 +1,47 @@
+TMDB MOVIES DATA ANALYSIS RESULTS
+==================================================
+
+Task 1: Movies sorted by release date (newest first)
+   → Saved to: task1_sorted_release_desc.csv
+
+Task 2: Movies with average vote > 7.5
+   → Total movies: 350
+   → Saved to: task2_high_rated.csv
+
+Task 3: Highest and lowest revenue movies
+   Highest revenue:
+      Title : Avatar (2009)
+      Revenue: $2,781,505,847
+   Lowest revenue:
+      Title : Wild Card (2015)
+      Revenue: $0
+
+Task 4: Total revenue of all movies
+   Total revenue: $432,720,192,875
+
+Task 5: Top 10 movies by profit
+   → Saved detailed list to: task5_top10_profit.csv
+   Preview (Top 5):
+      1387. Avatar (2009) — Profit: $2,544,505,847
+      4. Star Wars: The Force Awakens (2015) — Profit: $1,868,178,225
+      5232. Titanic (1997) — Profit: $1,645,034,188
+      1. Jurassic World (2015) — Profit: $1,363,528,810
+      5. Furious 7 (2015) — Profit: $1,316,249,360
+
+Task 6: Director and actor with most appearances
+   Director with most movies: Woody Allen (45 movies)
+   Actor with most movies   : Robert De Niro (72 movies)
+
+Task 7: Number of movies by genre
+   → Full list saved to: task7_genre_counts.csv
+   Top 10 genres:
+      Drama                : 4761 movies
+      Comedy               : 3793 movies
+      Thriller             : 2908 movies
+      Action               : 2385 movies
+      Romance              : 1712 movies
+      Horror               : 1637 movies
+      Adventure            : 1471 movies
+      Crime                : 1355 movies
+      Family               : 1231 movies
+      Science Fiction      : 1230 movies
